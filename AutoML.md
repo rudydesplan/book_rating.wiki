@@ -4,7 +4,10 @@ In order to find the best model, we tried the AutoML feature of Azure Machine Le
 
 To do so, we first created our workspace and then launched an AutoML task. We fed the task with data coming from the preprocessing steps with outliers kept. Our settings were the following : automatic validation set creation and random split of the set between 70% for the training set and 30% for the test set. The metric proposed by azure that fit the best for our task was : the normalized RMSE
 
-The best results came from two ensemble methods : VotingEnsemble and StackEnsemble. The models used to create the ensemble methods were the five first that gave the bests results : 
+The best results came from two ensemble methods : VotingEnsemble and StackEnsemble. 
+
+The models used for the ensemble methods were the five first that gave the bests results : 
+
 1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : bootstrap : false, max_features : 0.7, n_estimators : 25)
 1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : bootstrap : true, max_features : "sqrt", n_estimators : 25
 1. LightGBM with MaxAbsScaler preprocessor (hyperparameters : "min_data_in_leaf" : 20)
@@ -22,6 +25,12 @@ The best results came from two ensemble methods : VotingEnsemble and StackEnsemb
 
 
 Finally, the ensemble methods tested by AutoML tasks were:
-* VotingEnsemble (weights for each models : 1. : 0.2, 2. : 0.266, 3. : 0.1333, 4. : 0.0667, 5. : 0.3333) (NRMSE : 0.059761, MAE : 0.19929, RMSE : 0.29880, R2 : 0.23028)
-* StackEnsemble (NRMSE : 0.060298, MAE : 0.19996, RMSE : 0.30149, R2 : 0.21649)
+* VotingEnsemble (weights for each models : 1. : 0.2, 2. : 0.266, 3. : 0.1333, 4. : 0.0667, 5. : 0.3333) 
+* StackEnsemble
+
+| Models | NRMSE | MAE | RMSE | R2 |
+| --- | ----------- | ----------- | ----------| ---------|
+| VotingEnsemble | 0.059761 | 0.19929 | 0.29880 | 0.23028 |
+| StackEnsemble | 0.060298 | 0.19996 | 0.30149 | 0.21649 |
+
 
