@@ -11,5 +11,5 @@ The best results came from two ensemble methods : VotingEnsemble and StackEnsemb
 
 
 Finally, the ensemble methods tested by AutoML tasks were:
-* VotingEnsemble (weights : 1 : 0.2, 2: 0.266, 3: 0.1333, 4: 0.0667, 5: 0.3333) (NRMSE : 0.059761, MAE : 0.19929, RMSE : 0.29880, R2 : 0.23028)
+* VotingEnsemble (weights for each models : 1. : 0.2, 2. : 0.266, 3. : 0.1333, 4. : 0.0667, 5. : 0.3333) (NRMSE : 0.059761, MAE : 0.19929, RMSE : 0.29880, R2 : 0.23028)
 * StackEnsemble (NRMSE : 0.060298, MAE : 0.19996, RMSE : 0.30149, R2 : 0.21649)
