@@ -1,0 +1,1 @@
+In order to find the best model, we tried the AutoML feature of Azure Machine Learning tools. To do it
