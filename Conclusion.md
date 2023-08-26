@@ -1,0 +1,3 @@
+- Work on outliers
+- Work on works
+- Work on categorical variables
