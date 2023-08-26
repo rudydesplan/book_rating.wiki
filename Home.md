@@ -5,4 +5,4 @@ This wiki acts as a "report" of our work. It is divided as follows:
 	2. [Data Exploratory Analysis](https://github.com/rudydesplan/book_rating/wiki/Exploratory-Data-Analysis-(EDA))
 	3. [Feature Engineering](https://github.com/rudydesplan/book_rating/wiki/Feature-Engineering)
 2. Models
-3. Conclusion
+3. [Conclusion](https://github.com/rudydesplan/book_rating/wiki/Conclusion)
