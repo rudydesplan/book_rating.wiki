@@ -1,1 +1,4 @@
-# Exploratory Data Analysis (EDA)
+We performed an exploratory data analysis on the dataset's numerical features using box plots, density plots, and scatter plots. Our main findings include:
+- The `average_rating` feature has a distribution with 50% of its values concentrated between 3.77 and 4.14. This distribution appears to follow a Gaussian distribution with a mean of 3.93 and a standard deviation of 0.35. This suggests that, in general, Goodreads readers tend to give favorable ratings to books.
+- Certain features, such as `ratings_count `and `text_reviews_count`, exhibit a significant right skew due to the immense popularity of some books compared to others. These features have a wide range and pronounced outliers for highly popular series like Twilight, Harry Potter, and Lord of the Rings. Furthermore, these two features have a strong linear correlation (86%), which is not surprising.
+- Interestingly, the `num_pages `feature has a moderate linear correlation (0.37) with the `average_rating `feature, which is our target variable.
