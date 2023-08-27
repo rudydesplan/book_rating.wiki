@@ -8,10 +8,10 @@ The best results came from two ensemble methods : VotingEnsemble and StackEnsemb
 
 The models used for the ensemble methods were the five first that gave the bests results : 
 
-1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : bootstrap : false, max_features : 0.7, n_estimators : 25)
-1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : bootstrap : true, max_features : "sqrt", n_estimators : 25
+1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : "bootstrap" : "false", "max_features" : 0.7, "n_estimators" : 25)
+1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : bootstrap : true, "max_features" : "sqrt", "n_estimators" : 25)
 1. LightGBM with MaxAbsScaler preprocessor (hyperparameters : "min_data_in_leaf" : 20)
-1. Random Forest with StandardScalerWrapper preprocessor(with_mean : true and with_std : true) (hyperparameters : "bootstrap": true, "max_features": 0.4,"min_samples_leaf": 0.005080937188890647,"min_samples_split": 0.0008991789964660114, "n_estimators": 50)
+1. Random Forest with StandardScalerWrapper preprocessor("with_mean" : "true" and "with_std" : "true") (hyperparameters : "bootstrap": "true", "max_features": 0.4,"min_samples_leaf": 0.005080937188890647,"min_samples_split": 0.0008991789964660114, "n_estimators": 50)
 1. XGBoostRegressor with MaxAbsScaler preprocessor (hyperparameters : "tree_method": auto)
 
 
