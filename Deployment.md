@@ -1,3 +1,6 @@
+
+LINK : [Streamlit](https://bookrating-dsti.streamlit.app/)
+
 # Introduction
 
 Streamlit is an open-source Python library that allows developers to turn data scripts into interactive web applications swiftly.
