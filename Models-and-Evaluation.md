@@ -21,7 +21,7 @@ After implementing the previous models, linear regression gave a very low R2 (ar
 
 **AutoML:**
 
-In order to find the best model, we tried the AutoML feature of Azure Machine Learning tools.
+In order to find the best model automatically, we also tried the AutoML feature of Azure Machine Learning tools.
 
 To do so, we first created our workspace and then launched an AutoML task. We fed the task with data coming from the preprocessing steps with outliers kept (with_outliers.csv). After waiting for about 45 minutes, we got the results. Our settings were the following : automatic validation set creation and random split of the set between 70% for the training set and 30% for the test set. The metric proposed by azure that fit the best for our task was : the normalized RMSE (NRMSE)
 
@@ -29,11 +29,11 @@ The best results came from two ensemble methods : VotingEnsemble and StackEnsemb
 
 The models used in theses ensemble methods were the five first that gave the bests results : 
 
-1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : "bootstrap" : "false", "max_features" : 0.7, "n_estimators" : 25)
-1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : bootstrap : true, "max_features" : "sqrt", "n_estimators" : 25)
-1. LightGBM with MaxAbsScaler preprocessor (hyperparameters : "min_data_in_leaf" : 20)
-1. Random Forest with StandardScalerWrapper preprocessor("with_mean" : "true" and "with_std" : "true") (hyperparameters : "bootstrap": "true", "max_features": 0.4,"min_samples_leaf": 0.005080937188890647,"min_samples_split": 0.0008991789964660114, "n_estimators": 50)
-1. XGBoostRegressor with MaxAbsScaler preprocessor (hyperparameters : "tree_method": auto)
+1. Random Forest with a MinMaxScaler preprocessor (hyperparameters of RandomForest: "bootstrap" : "false", "max_features" : 0.7, "n_estimators" : 25)
+1. Random Forest with a MinMaxScaler preprocessor (hyperparameters of RandomForest: bootstrap : true, "max_features" : "sqrt", "n_estimators" : 25)
+1. LightGBM with MaxAbsScaler preprocessor (hyperparameters of LigthGBM: "min_data_in_leaf" : 20)
+1. Random Forest with StandardScalerWrapper preprocessor("with_mean" : "true" and "with_std" : "true") (hyperparameters of RandomForest: "bootstrap": "true", "max_features": 0.4,"min_samples_leaf": 0.005080937188890647,"min_samples_split": 0.0008991789964660114, "n_estimators": 50)
+1. XGBoostRegressor with MaxAbsScaler preprocessor (hyperparameters of XGBoostREgressor : "tree_method": auto)
 
 
 | Models | NRMSE | MAE | RMSE | R2 |
