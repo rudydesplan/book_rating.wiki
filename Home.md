@@ -8,4 +8,4 @@ The purpose of this project was to build a model that could predict the rating o
        [Feature Engineering](https://github.com/rudydesplan/book_rating/wiki/Feature-Engineering)
 2. `Models`
 3. Deployment
-3. [Conclusion](https://github.com/rudydesplan/book_rating/wiki/Conclusion)
+4. [Conclusion](https://github.com/rudydesplan/book_rating/wiki/Conclusion)
