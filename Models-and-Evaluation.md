@@ -19,10 +19,8 @@ To solve this regression task, we used the following models:
 
 After implementing the previous models, linear regression gave a very low R2 (around 0.05) which means the model fit the data very poorly. Decision tree and Random forest gave good results on training data but not on testing which means we have an over-fitting. In other words, the models are too complex, they are fitting the training data very well but are not able to generalize to new unseen data. Boosting models were better regarding generalization but nevertheless, we still had a bit of over-fitting. Moreover, to further study the generalization ability of each model on unseen data, we tried k-fold Cross-Validation using cross_validate function from scikit-learn library. Finally, to reduce the gap between the training and the testing, we fine-tuned the hyperparameters using the Grid Search technique. XGBoost was the best model with RMSE = 0.3, MAE = 0.19, and R2 = 0.3. 
 
-**AutoML**
+**AutoML:**
 
-
-***
 In order to find the best model, we tried the AutoML feature of Azure Machine Learning tools.
 
 To do so, we first created our workspace and then launched an AutoML task. We fed the task with data coming from the preprocessing steps with outliers kept (with_outliers.csv). After waiting for about 45 minutes, we got the results. Our settings were the following : automatic validation set creation and random split of the set between 70% for the training set and 30% for the test set. The metric proposed by azure that fit the best for our task was : the normalized RMSE (NRMSE)
