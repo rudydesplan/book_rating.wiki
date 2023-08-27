@@ -2,11 +2,11 @@
 ***
 In order to find the best model, we tried the AutoML feature of Azure Machine Learning tools.
 
-To do so, we first created our workspace and then launched an AutoML task. We fed the task with data coming from the preprocessing steps with outliers kept (with_outliers.csv). Our settings were the following : automatic validation set creation and random split of the set between 70% for the training set and 30% for the test set. The metric proposed by azure that fit the best for our task was : the normalized RMSE (NRMSE)
+To do so, we first created our workspace and then launched an AutoML task. We fed the task with data coming from the preprocessing steps with outliers kept (with_outliers.csv). After waiting for about 45 minutes, we got the results. Our settings were the following : automatic validation set creation and random split of the set between 70% for the training set and 30% for the test set. The metric proposed by azure that fit the best for our task was : the normalized RMSE (NRMSE)
 
 The best results came from two ensemble methods : VotingEnsemble and StackEnsemble. 
 
-The models used for the ensemble methods were the five first that gave the bests results : 
+The models used in theses ensemble methods were the five first that gave the bests results : 
 
 1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : "bootstrap" : "false", "max_features" : 0.7, "n_estimators" : 25)
 1. Random Forest with a MinMaxScaler preprocessor (hyperparameters : bootstrap : true, "max_features" : "sqrt", "n_estimators" : 25)
@@ -33,4 +33,5 @@ Finally, the ensemble methods tested by AutoML tasks were:
 | VotingEnsemble | 0.059761 | 0.19929 | 0.29880 | 0.23028 |
 | StackEnsemble | 0.060298 | 0.19996 | 0.30149 | 0.21649 |
 
-
+For the VotingEnsemble models, the most important features were the following : 
+<img width="576" alt="Capture d’écran 2023-08-27 à 15 31 52" src="https://github.com/rudydesplan/book_rating/assets/103416071/aa2c5f9b-c628-4931-95e5-dc265172a208">
