@@ -19,6 +19,16 @@ To solve this regression task, we used the following models:
 
 After implementing the previous models, linear regression gave a very low R2 (around 0.05) which means the model fit the data very poorly. Decision tree and Random forest gave good results on training data but not on testing which means we have an over-fitting. In other words, the models are too complex, they are fitting the training data very well but are not able to generalize to new unseen data. Boosting models were better regarding generalization but nevertheless, we still had a bit of over-fitting. Moreover, to further study the generalization ability of each model on unseen data, we tried k-fold Cross-Validation using cross_validate function from scikit-learn library. Finally, to reduce the gap between the training and the testing, we fine-tuned the hyperparameters using the Grid Search technique. XGBoost was the best model with RMSE = 0.3, MAE = 0.19, and R2 = 0.3. 
 
+| Models | MAE | RMSE | R2 |
+| --- | ----------- | ----------| ---------|
+| Linear Regression | 0.2262 | 0.3677 | 0.05 |
+| Decision Tree | 0.2807 | 0.4309 | -0.3 |
+| Random Forest | 0.2027 | 0.3238 | 0.26 |
+| XGBoost | 0.205 | 0.3276 | 0.25 |
+| Adaboost | 0.2307 | 0.3334 | 0.22 |
+| EBM | 0.2096 | 0.3236 | 0.26 |
+
+
 **AutoML:**
 
 In order to find the best model automatically, we also tried the AutoML feature of Azure Machine Learning tools.
