@@ -6,6 +6,6 @@ The purpose of this project was to build a model that could predict the rating o
        [Data Cleaning](https://github.com/rudydesplan/book_rating/wiki/Data-cleaning)
        [Data Exploratory Analysis](https://github.com/rudydesplan/book_rating/wiki/Exploratory-Data-Analysis-(EDA))
        [Feature Engineering](https://github.com/rudydesplan/book_rating/wiki/Feature-Engineering)
-2. `Models`
+2. [Models] (https://github.com/rudydesplan/book_rating/wiki/Models-and-Evaluation)
 3. Deployment
 4. [Conclusion](https://github.com/rudydesplan/book_rating/wiki/Conclusion)
