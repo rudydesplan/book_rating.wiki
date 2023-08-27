@@ -17,7 +17,7 @@ This deployment should be seamless, efficient, and user-friendly.
 ### Strategic and Comprehensive Action Plan
 
 1. Fetch the Model: The XGBoost model is stored remotely, so the first step is to fetch this model using the requests library.
-2. Load the Model: Once fetched, the model needs to be loaded into the application's memory. For the case of a pickle file, the Python pickle library facilitates this.
+2. Load the Model: Once fetched, the model needs to be loaded into the application's memory. 
 3. User Interface: Create an interface using Streamlit widgets where users can easily upload their CSV files.
 4. Prediction: Process the uploaded CSV file and use the XGBoost model to make predictions.
 5. Display Results: Showcase the predictions back to the user on the web interface.
@@ -32,7 +32,7 @@ This deployment should be seamless, efficient, and user-friendly.
 
 2. Model Loading:
 
-   Utilize the pickle library to deserialize the model from the temporary file, thus making it ready for predictions.
+   Deserialize the model from the temporary file, thus making it ready for predictions.
 
 3. Streamlit Interface:
 
